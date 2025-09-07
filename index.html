@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obsidian Digital | Premium Web Development & Design</title>
+    <meta name="description" content="Premium web development and design services with a focus on luxury and innovation.">
+    <meta name="theme-color" content="#0D0D0D">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="logo">OBSIDIAN</div>
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">OBSIDIAN</a>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">Crafting Digital <span class="highlight">Excellence</span></h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">Premium web solutions with a luxurious touch</p>
+            <div class="cta-buttons" data-aos="fade-up" data-aos-delay="600">
+                <a href="#contact" class="btn btn-primary">Get Started</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="line"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <canvas id="hero-canvas"></canvas>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Who We Are</span>
+                <h2 class="section-title">About <span class="highlight">Obsidian Digital</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p>At Obsidian Digital, we create premium digital experiences that elevate brands and engage audiences. Our team of expert designers and developers craft bespoke websites that combine stunning aesthetics with cutting-edge technology.</p>
+                    <p>With a focus on innovation and attention to detail, we transform ideas into immersive digital realities that leave a lasting impression.</p>
+                    
+                    <!-- 3D Interactive Showcase -->
+                    <div class="showcase-3d" id="showcase-3d">
+                        <div class="showcase-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="showcase-icon">
+                                <div class="cube-3d">
+                                    <div class="face front"></div>
+                                    <div class="face back"></div>
+                                    <div class="face right"></div>
+                                    <div class="face left"></div>
+                                    <div class="face top"></div>
+                                    <div class="face bottom"></div>
+                                </div>
+                            </div>
+                            <h3>Innovative Design</h3>
+                            <p>We create visually stunning interfaces that captivate and engage your audience.</p>
+                        </div>
+                        
+                        <div class="showcase-item" data-aos="fade-up" data-aos-delay="200">
+                            <div class="showcase-icon">
+                                <div class="sphere-3d"></div>
+                            </div>
+                            <h3>Seamless Experience</h3>
+                            <p>Our focus on user experience ensures intuitive and enjoyable interactions.</p>
+                        </div>
+                        
+                        <div class="showcase-item" data-aos="fade-up" data-aos-delay="300">
+                            <div class="showcase-icon">
+                                <div class="pyramid-3d">
+                                    <div class="base"></div>
+                                    <div class="side1"></div>
+                                    <div class="side2"></div>
+                                    <div class="side3"></div>
+                                </div>
+                            </div>
+                            <h3>Cutting-Edge Tech</h3>
+                            <p>We leverage the latest technologies to build fast, secure, and scalable solutions.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image" data-aos="fade-left" data-aos-delay="200">
+                    <div class="image-wrapper hover-3d" data-tilt data-tilt-scale="1.05" data-tilt-glare="true" data-tilt-max-glare="0.2">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Our Workspace">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact <span class="highlight">Us</span></h2>
+            </div>
+            <div class="contact-content">
+                <div class="social-showcase" data-aos="fade-up">
+                    <h3>Connect With Us</h3>
+                    <p>Join our community and stay updated with our latest work and announcements.</p>
+                    
+                    <div class="social-links-3d">
+                        <a href="https://discord.gg/6sUpAv8J4A" target="_blank" class="social-3d discord-3d" data-tilt data-tilt-scale="1.1" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                            <div class="social-content">
+                                <div class="social-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.14 96.36"><path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.85.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/></svg>
+                                </div>
+                                <h4>Join Our Discord</h4>
+                                <p>Connect with our community</p>
+                                <div class="social-hover"></div>
+                            </div>
+                        </a>
+                        
+                        <a href="https://www.tiktok.com/@obsidiandigital2" target="_blank" class="social-3d tiktok-3d" data-tilt data-tilt-scale="1.1" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                            <div class="social-content">
+                                <div class="social-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2859 3333"><path d="M2081 0c55 473 319 755 778 785v532c-266 26-499-61-770-225v995c0 1264-1378 1659-1932 731-356-583-138-1606 1004-1647v561c-87 14-180 36-265 65-254 86-398 303-358 496 77 382 1163 522 1139-996V0h561z"/></svg>
+                                </div>
+                                <h4>Follow on TikTok</h4>
+                                <p>See our latest creations</p>
+                                <div class="social-hover"></div>
+                            </div>
+                        </a>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">OBSIDIAN</a>
+                    <p>Premium web development and design services with a focus on luxury and innovation.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-cta">
+                    <h4>Start Your Project</h4>
+                    <p>Ready to create something extraordinary? Let's collaborate and bring your vision to life with our premium web solutions.</p>
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Obsidian Digital. All rights reserved.</p>
+            </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
